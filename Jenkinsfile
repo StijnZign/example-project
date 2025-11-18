@@ -17,7 +17,7 @@ pipeline {
                 }
                 stage('Build protobuf') {
                     steps {
-                        sh 'bazel build :@protobuf:protobuf --remote_cache=http://192.168.2.4:9090'
+                        sh 'bazel build @protobuf//:protobuf --remote_cache=http://192.168.2.4:9090'
                     }
                 }
             }
