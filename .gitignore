@@ -1,0 +1,4 @@
+bazel-bin
+bazel-example-project
+bazel-out
+bazel-testlogs

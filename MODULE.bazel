@@ -1,0 +1,3 @@
+module(name = "example_project")
+
+bazel_dep(name = "protobuf", version = "33.1")
